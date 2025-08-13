@@ -1,9 +1,17 @@
 <script setup>
-  const now = new Date
+import Button from './components/Button.vue'
 </script>
 
 <template>
-  <div>{{ now.toLocaleDateString("ru") }}</div>
+  <main class="main">
+      <Button>Save</Button>
+  </main>
 </template>
 
-<style scoped></style>
+<style scoped>
+  .main {
+    background: var(--color-bg-main);
+    padding: 60px 50px;
+    border-radius: 25px;
+  }
+</style>
